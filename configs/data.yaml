@@ -1,0 +1,8 @@
+source:
+  base_url: https://www.football-data.co.uk/mmz4281
+  timeout: 30
+  retries: 3
+leagues: [E0]          # E0 = Premier League
+seasons:
+  start: 2010          # saison 2010-11
+  end: 2026            # saison 2026-27 (en cours)

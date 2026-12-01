@@ -25,6 +25,12 @@ def test_train_strictly_before_test_and_no_overlap():
         assert df.iloc[tr]["date"].max() < df.iloc[te]["date"].min()
 
 
+def test_rolling_window():
+    df = _df()
+    _, tr, _ = list(walk_forward_splits(df, min_train_seasons=3, max_train_seasons=2))[0]
+    assert sorted(df.iloc[tr]["season"].unique()) == [2019, 2020]
+
+
 def test_not_enough_seasons():
     with pytest.raises(ValueError):
         list(walk_forward_splits(_df(), min_train_seasons=5))

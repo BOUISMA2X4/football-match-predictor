@@ -1,0 +1,9 @@
+elo:
+  k: 20.0
+  home_adv: 60.0
+  init: 1500.0
+  season_reg: 0.25
+form:
+  alpha: 0.3
+h2h:
+  max_meetings: 10
