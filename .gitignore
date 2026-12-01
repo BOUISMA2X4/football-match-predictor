@@ -2,7 +2,7 @@
 venv/
 .env
 *.egg-info/
-data/
+/data/
 mlruns/
 mlartifacts/
 __pycache__/
